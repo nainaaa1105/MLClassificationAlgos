@@ -1,0 +1,3 @@
+This project analyzes the Titanic dataset to predict passenger survival using various classification algorithms. The workflow includes data cleaning, handling missing values, feature engineering (such as encoding categorical variables), and exploratory data analysis to identify patterns affecting survival.
+
+Multiple machine learning models—including Logistic Regression, Decision Tree, Random Forest, K-Nearest Neighbors, and Support Vector Machine—are trained and evaluated. Model performance is compared using metrics such as accuracy, precision, recall, F1-score, and confusion matrix, enabling a clear understanding of each algorithm’s strengths and limitations on the dataset.
